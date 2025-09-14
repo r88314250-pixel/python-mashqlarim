@@ -1,0 +1,2 @@
+# python-mashqlarim
+150
